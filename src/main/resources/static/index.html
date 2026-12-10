@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartResolve - Submit a Complaint</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <h1>SmartResolve</h1>
+    <nav>
+        <a href="/index.html" class="active">Submit a Complaint</a>
+        <a href="/admin.html">Admin Dashboard</a>
+    </nav>
+</header>
+
+<main class="container">
+    <section class="card">
+        <h2>Submit a Complaint</h2>
+        <p class="subtitle">Tell us what went wrong and we will look into it.</p>
+
+        <form id="complaint-form" novalidate>
+            <label for="customerName">Your name</label>
+            <input type="text" id="customerName" maxlength="100">
+
+            <label for="customerEmail">Your email</label>
+            <input type="email" id="customerEmail" maxlength="150">
+
+            <label for="complaintText">Your complaint</label>
+            <textarea id="complaintText" rows="6" maxlength="5000"></textarea>
+
+            <button type="submit" id="submit-button">Submit complaint</button>
+        </form>
+
+        <div id="message" class="message hidden" role="alert"></div>
+    </section>
+</main>
+
+<script src="/js/submit.js"></script>
+</body>
+</html>

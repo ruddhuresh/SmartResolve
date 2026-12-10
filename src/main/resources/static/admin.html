@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartResolve - Admin Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <h1>SmartResolve</h1>
+    <nav>
+        <a href="/index.html">Submit a Complaint</a>
+        <a href="/admin.html" class="active">Admin Dashboard</a>
+    </nav>
+</header>
+
+<main class="container wide">
+    <section class="card">
+        <div class="toolbar">
+            <h2>Complaints</h2>
+            <div class="toolbar-controls">
+                <label for="status-filter" class="inline-label">Status</label>
+                <select id="status-filter">
+                    <option value="ALL">All</option>
+                    <option value="OPEN">Open</option>
+                    <option value="IN_PROGRESS">In Progress</option>
+                    <option value="RESOLVED">Resolved</option>
+                </select>
+                <button type="button" id="refresh-button" class="btn-small">Refresh</button>
+            </div>
+        </div>
+
+        <p id="summary" class="subtitle"></p>
+        <div id="message" class="message hidden" role="alert"></div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Customer</th>
+                    <th>Complaint</th>
+                    <th>Predicted category</th>
+                    <th>Status</th>
+                    <th>Submitted</th>
+                    <th>Actions</th>
+                </tr>
+                </thead>
+                <tbody id="complaints-body"></tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<dialog id="details-dialog">
+    <h3 id="detail-title"></h3>
+    <dl class="details">
+        <dt>Customer</dt>
+        <dd id="detail-name"></dd>
+        <dt>Email</dt>
+        <dd id="detail-email"></dd>
+        <dt>Submitted</dt>
+        <dd id="detail-created"></dd>
+        <dt>Status</dt>
+        <dd id="detail-status"></dd>
+        <dt>Predicted category</dt>
+        <dd id="detail-category"></dd>
+        <dt>Complaint</dt>
+        <dd id="detail-text" class="detail-text"></dd>
+    </dl>
+    <p class="note">The category is suggested by the machine-learning model and may be wrong. Please review it before acting.</p>
+    <button type="button" id="close-dialog">Close</button>
+</dialog>
+
+<script src="/js/admin.js"></script>
+</body>
+</html>
