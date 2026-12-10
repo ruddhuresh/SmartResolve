@@ -350,11 +350,15 @@ In a small manual check with five newly worded complaints, four were classified 
 
 ## Screenshots
 
-<!-- Add screenshots with dummy data only (no real names or emails), then uncomment the lines below.
+<img width="1917" height="866" alt="Screenshot 2026-12-10 144719" src="https://github.com/user-attachments/assets/ea7f3db1-fbf9-4fcf-a1a1-73799236f5db" />
 
-![Submit page](docs/screenshots/submit.png)
-![Admin dashboard](docs/screenshots/dashboard.png)
--->
+<img width="1917" height="807" alt="Screenshot 2026-12-10 144708" src="https://github.com/user-attachments/assets/2cbedcb8-c5c4-4a20-9682-1d48c7277809" />
+<img width="1917" height="816" alt="Screenshot 2026-12-10 144640" src="https://github.com/user-attachments/assets/154efef7-7b20-4566-8837-0bdbf5e701c5" />
+<img width="1908" height="862" alt="Screenshot 2026-12-10 144632" src="https://github.com/user-attachments/assets/3e6ee228-ddca-4ae4-a101-5cfa023a5205" />
+
+
+
+
 
 ---
 
